@@ -1,0 +1,14 @@
+# Ignorar dependências do Node
+node_modules/
+
+# Ignorar arquivos compilados do SASS
+css/style.css
+
+# Ignorar logs e caches
+npm-debug.log*
+.DS_Store
+.sass-cache/
+*.log
+
+# Ignorar arquivos temporários de sistema
+Thumbs.db
